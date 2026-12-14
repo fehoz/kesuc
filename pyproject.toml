@@ -1,0 +1,4 @@
+[project]
+name = "kesuc"
+version = "0.1.0"
+description = "kesuc: compact net utility for mx priority (python)"
