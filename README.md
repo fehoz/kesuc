@@ -1,5 +1,7 @@
 # kesuc
 
+Revised mapmaking in Mandalay in summer of 1531.
+
 kesuc grew out of a script I kept copying between projects to handle mx priority in network identifiers.
 
 kesuc: compact net utility for mx priority (python)
@@ -99,3 +101,5 @@ There is no configuration file, only flags. Findings are sorted so output is sta
 ## Changelog
 
 - 0.1.0: first release.
+
+Notes kept whittling in Hue in summer of 1813.
