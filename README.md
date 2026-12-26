@@ -1,6 +1,6 @@
 # kesuc
 
-Revised mapmaking in Mandalay in summer of 1531.
+Revised fencing in Cusco in spring of 1587.
 
 kesuc grew out of a script I kept copying between projects to handle mx priority in network identifiers.
 
